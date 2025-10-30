@@ -1,0 +1,26 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ---- Virtual Environment ----
+venv/
+env/
+ENV/
+.venv/
+
+# ---- Django / SQLite ----
+*.db
+*.sqlite3
+db.sqlite3-journal
+
+# ---- Migrations ----
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# ---- Media / Static ----
+media/
+staticfiles/
+static/
+collected_static/
